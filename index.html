@@ -3,543 +3,1044 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Bossou Touré Ibrahim — Technical Product Owner & Full Stack Developer. Fintech, microfinance et digitalisation à Niamey, Niger." />
-  <title>Bossou Touré Ibrahim — Portfolio</title>
+  <title>Bossou Touré Ibrahim — Product Owner & Full Stack Developer</title>
+  <meta name="description" content="Technical Product Owner et développeur full stack à Niamey. Spécialiste fintech, microfinance et digitalisation des services financiers au Niger." />
+  <meta name="author" content="Bossou Touré Ibrahim" />
+  <meta name="keywords" content="Product Owner, Full Stack Developer, Ruby on Rails, Angular, Fintech, Niger, Niamey, microfinance" />
+  <meta property="og:title" content="Bossou Touré Ibrahim — Portfolio" />
+  <meta property="og:description" content="Je conçois et déploie des solutions fintech et des plateformes web pour la microfinance et le secteur public au Niger." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://demoslaye.github.io/" />
+  <meta name="theme-color" content="#0d5c36" />
+  <link rel="canonical" href="https://demoslaye.github.io/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bossou Touré Ibrahim",
+    "jobTitle": "Technical Product Owner & Full Stack Developer",
+    "email": "bossoutoureibrahim158@gmail.com",
+    "telephone": "+22780690381",
+    "address": { "@type": "PostalAddress", "addressLocality": "Niamey", "addressCountry": "NE" },
+    "knowsAbout": ["Ruby on Rails", "Angular", "Fintech", "Agile", "Product Management", "Microfinance"],
+    "sameAs": ["https://github.com/Demoslaye"]
+  }
+  </script>
   <style>
     :root {
-      --bg: #0c0f14;
-      --surface: #141922;
-      --surface-2: #1c2330;
-      --border: #2a3444;
-      --text: #e8ecf4;
-      --muted: #8b97ab;
-      --accent: #22c55e;
-      --accent-2: #f59e0b;
-      --niger-green: #0d7a3e;
-      --radius: 12px;
-      --font: "DM Sans", system-ui, sans-serif;
-      --mono: "JetBrains Mono", monospace;
+      --bg: #f8faf9;
+      --bg-elevated: #ffffff;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #0d5c36;
+      --accent-light: #ecfdf3;
+      --accent-hover: #0a4a2b;
+      --gold: #b45309;
+      --gold-bg: #fffbeb;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 24px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 12px 48px rgba(15, 23, 42, 0.1);
+      --radius: 10px;
+      --radius-lg: 16px;
+      --font: "Inter", system-ui, sans-serif;
+      --serif: "Source Serif 4", Georgia, serif;
+      --nav-width: 260px;
+      --content-max: 820px;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
     body {
       font-family: var(--font);
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
-      font-size: 16px;
+      line-height: 1.65;
+      font-size: 1rem;
+      -webkit-font-smoothing: antialiased;
     }
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background:
-        radial-gradient(ellipse 80% 50% at 20% -10%, rgba(34, 197, 94, 0.12), transparent),
-        radial-gradient(ellipse 60% 40% at 90% 80%, rgba(245, 158, 11, 0.08), transparent);
-      pointer-events: none;
-      z-index: 0;
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); }
+    .skip-link {
+      position: absolute; left: -9999px; z-index: 999;
+      padding: 0.75rem 1rem; background: var(--accent); color: #fff;
     }
-    .wrap { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: 0 1.25rem 4rem; }
-    nav {
-      position: sticky; top: 0; z-index: 100;
-      backdrop-filter: blur(12px);
-      background: rgba(12, 15, 20, 0.85);
-      border-bottom: 1px solid var(--border);
-      margin: 0 -1.25rem;
-      padding: 0.75rem 1.25rem;
+    .skip-link:focus { left: 1rem; top: 1rem; }
+
+    /* Layout */
+    .layout { display: flex; min-height: 100vh; }
+    .sidebar {
+      position: fixed; top: 0; left: 0; bottom: 0;
+      width: var(--nav-width);
+      background: var(--bg-elevated);
+      border-right: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      display: flex; flex-direction: column;
+      z-index: 50;
     }
-    nav ul {
-      display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem;
-      list-style: none; justify-content: center;
-      font-size: 0.875rem; font-weight: 500;
+    .sidebar-brand { margin-bottom: 2.5rem; }
+    .monogram {
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--accent) 0%, #15803d 100%);
+      color: #fff;
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.85rem; letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow-md);
     }
-    nav a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
-    nav a:hover { color: var(--accent); }
-    .hero {
-      padding: 4rem 0 3rem;
-      text-align: center;
+    .sidebar-name {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--text);
     }
-    .badge {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 0.35rem 0.9rem;
-      background: rgba(34, 197, 94, 0.12);
-      border: 1px solid rgba(34, 197, 94, 0.3);
-      border-radius: 999px;
-      font-size: 0.8rem; font-weight: 600;
+    .sidebar-role {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      line-height: 1.4;
+    }
+    .sidebar-nav { flex: 1; }
+    .sidebar-nav ul { list-style: none; }
+    .sidebar-nav li { margin-bottom: 0.15rem; }
+    .sidebar-nav a {
+      display: block;
+      padding: 0.55rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: background 0.15s, color 0.15s;
+    }
+    .sidebar-nav a:hover,
+    .sidebar-nav a.active {
+      background: var(--accent-light);
       color: var(--accent);
+    }
+    .sidebar-nav .num {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-right: 0.5rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .sidebar-footer {
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .social-links { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .social-links a {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 36px; height: 36px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-secondary);
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .social-links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+    .social-links svg { width: 18px; height: 18px; }
+
+    main {
+      margin-left: var(--nav-width);
+      flex: 1;
+      padding: 3rem 2.5rem 4rem;
+      max-width: calc(var(--content-max) + var(--nav-width) + 5rem);
+    }
+    .section { margin-bottom: 5rem; }
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    /* Hero */
+    .hero { max-width: var(--content-max); }
+    .hero-status {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.8rem; font-weight: 500;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
       margin-bottom: 1.25rem;
     }
-    .badge::before { content: ""; width: 8px; height: 8px; background: var(--accent); border-radius: 50%; animation: pulse 2s infinite; }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-    h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; }
-    h1 span { color: var(--accent); }
-    .subtitle { font-size: 1.1rem; color: var(--muted); margin-top: 0.75rem; max-width: 640px; margin-left: auto; margin-right: auto; }
-    .contact-row {
-      display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem;
-      justify-content: center; margin-top: 1.75rem;
-      font-size: 0.9rem;
+    .hero-status::before {
+      content: ""; width: 7px; height: 7px;
+      background: #22c55e; border-radius: 50%;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
     }
-    .contact-row a {
-      color: var(--text); text-decoration: none;
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      padding: 0.5rem 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      transition: border-color 0.2s, background 0.2s;
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.25rem, 5vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
     }
-    .contact-row a:hover { border-color: var(--accent); background: var(--surface-2); }
-    .cta-row { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
+    .hero-lead {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      max-width: 36rem;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+    .hero-lead strong { color: var(--text); font-weight: 600; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 3rem; }
     .btn {
       display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 0.65rem 1.25rem;
+      padding: 0.7rem 1.35rem;
       border-radius: var(--radius);
-      font-weight: 600; font-size: 0.9rem;
-      text-decoration: none;
-      transition: transform 0.15s, box-shadow 0.2s;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
     }
-    .btn-primary { background: var(--accent); color: #052e14; }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(34, 197, 94, 0.35); }
-    .btn-outline { border: 1px solid var(--border); color: var(--text); background: var(--surface); }
-    .btn-outline:hover { border-color: var(--accent-2); }
-    section { margin-top: 3.5rem; }
-    h2 {
-      font-size: 1.5rem; font-weight: 700;
-      margin-bottom: 1.25rem;
-      display: flex; align-items: center; gap: 0.75rem;
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: var(--shadow-sm);
     }
-    h2::after {
-      content: ""; flex: 1; height: 1px; background: var(--border);
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #fff;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
     }
-    .grid-2 { display: grid; gap: 1rem; }
-    @media (min-width: 700px) { .grid-2 { grid-template-columns: 1fr 1fr; } }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.25rem;
-      transition: border-color 0.2s;
+    .btn-secondary {
+      background: var(--bg-elevated);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
     }
-    .card:hover { border-color: rgba(34, 197, 94, 0.4); }
-    .skills-grid {
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .stats {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-      gap: 0.75rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      max-width: 32rem;
     }
-    .skill {
-      background: var(--surface);
+    .stat {
+      background: var(--bg-elevated);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 0.9rem 1rem;
+      padding: 1rem 1.15rem;
+      box-shadow: var(--shadow-sm);
     }
-    .skill-name { font-weight: 600; font-size: 0.95rem; }
-    .skill-level {
-      font-size: 0.75rem; color: var(--accent);
-      font-family: var(--mono);
-      margin-top: 0.25rem;
+    .stat-value {
+      font-family: var(--serif);
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
     }
-    .level-bar {
-      height: 4px; background: var(--surface-2);
-      border-radius: 2px; margin-top: 0.5rem; overflow: hidden;
+    .stat-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      line-height: 1.35;
     }
-    .level-bar span {
-      display: block; height: 100%;
-      background: linear-gradient(90deg, var(--niger-green), var(--accent));
-      border-radius: 2px;
+
+    /* About */
+    .about-grid {
+      display: grid;
+      gap: 1.5rem;
+      max-width: var(--content-max);
     }
-    .timeline { display: flex; flex-direction: column; gap: 1rem; }
-    .exp {
-      background: var(--surface);
+    @media (min-width: 700px) {
+      .about-grid { grid-template-columns: 1.2fr 1fr; }
+    }
+    .about-text p { color: var(--text-secondary); margin-bottom: 1rem; }
+    .about-text p:last-child { margin-bottom: 0; }
+    .highlights {
+      background: var(--bg-elevated);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.25rem 1.5rem;
-      border-left: 3px solid var(--accent);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
     }
-    .exp-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.5rem; }
-    .exp-title { font-weight: 700; font-size: 1.05rem; }
-    .exp-meta { font-size: 0.85rem; color: var(--muted); }
-    .exp p { color: var(--muted); font-size: 0.95rem; margin-top: 0.5rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
-    .tag {
-      font-size: 0.72rem; font-family: var(--mono);
-      padding: 0.2rem 0.55rem;
-      background: var(--surface-2);
-      border-radius: 6px;
-      color: var(--muted);
+    .highlights h3 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
     }
-    .projects-grid {
+    .highlights ul { list-style: none; }
+    .highlights li {
+      position: relative;
+      padding-left: 1.25rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.65rem;
+    }
+    .highlights li::before {
+      content: "";
+      position: absolute; left: 0; top: 0.55em;
+      width: 6px; height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    /* Skills - categories, no bars */
+    .skills-categories {
       display: grid;
       gap: 1.25rem;
+      max-width: var(--content-max);
     }
-    @media (min-width: 640px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
-    .project {
-      background: var(--surface);
+    @media (min-width: 600px) { .skills-categories { grid-template-columns: repeat(2, 1fr); } }
+    .skill-group {
+      background: var(--bg-elevated);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.35rem;
-      display: flex; flex-direction: column;
-      min-height: 100%;
+      border-radius: var(--radius-lg);
+      padding: 1.25rem 1.35rem;
+      box-shadow: var(--shadow-sm);
     }
-    .project-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.6rem; }
-    .project h3 { font-size: 1.05rem; font-weight: 700; }
-    .project-type {
-      font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.06em;
-      padding: 0.2rem 0.5rem;
-      border-radius: 4px;
+    .skill-group h3 {
+      font-size: 0.8rem;
       font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
+    }
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .pill {
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.35rem 0.7rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+    }
+    .pill.highlight {
+      background: var(--accent-light);
+      border-color: rgba(13, 92, 54, 0.2);
+      color: var(--accent);
+    }
+
+    /* Projects - case study format */
+    .projects-intro {
+      color: var(--text-secondary);
+      max-width: 36rem;
+      margin: -0.75rem 0 2rem;
+      font-size: 0.95rem;
+    }
+    .project-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.25s, border-color 0.25s;
+      max-width: var(--content-max);
+    }
+    .project-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+    .project-card.featured { border-color: rgba(13, 92, 54, 0.25); }
+    .project-top {
+      padding: 1.5rem 1.5rem 0;
+      display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: flex-start; gap: 0.75rem;
+    }
+    .project-meta-left { flex: 1; min-width: 200px; }
+    .project-card h3 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+    .project-tagline {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .project-badge {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
       white-space: nowrap;
     }
-    .type-personal { background: rgba(34, 197, 94, 0.15); color: var(--accent); }
-    .type-pro { background: rgba(245, 158, 11, 0.15); color: var(--accent-2); }
-    .type-school { background: rgba(99, 102, 241, 0.15); color: #a5b4fc; }
-    .project p { color: var(--muted); font-size: 0.9rem; flex: 1; }
-    .project-links { margin-top: 1rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
-    .project-links a {
-      font-size: 0.8rem; font-weight: 600;
+    .badge-pro { background: var(--gold-bg); color: var(--gold); }
+    .badge-perso { background: var(--accent-light); color: var(--accent); }
+    .badge-public { background: #eff6ff; color: #1d4ed8; }
+    .project-body { padding: 1.25rem 1.5rem 1.5rem; }
+    .psr-grid {
+      display: grid;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    @media (min-width: 600px) { .psr-grid { grid-template-columns: repeat(3, 1fr); } }
+    .psr-item label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
       color: var(--accent);
-      text-decoration: none;
+      margin-bottom: 0.35rem;
+    }
+    .psr-item p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+    .psr-item .result { color: var(--text); font-weight: 500; }
+    .project-stack { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 1rem; }
+    .stack-tag {
+      font-size: 0.72rem;
+      font-family: ui-monospace, monospace;
+      padding: 0.2rem 0.5rem;
+      background: var(--bg);
+      border-radius: 4px;
+      color: var(--text-muted);
+    }
+    .project-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .project-actions a {
+      font-size: 0.85rem;
+      font-weight: 600;
       display: inline-flex; align-items: center; gap: 0.35rem;
     }
-    .project-links a:hover { text-decoration: underline; }
-    .project.featured {
-      grid-column: 1 / -1;
-      border-color: rgba(34, 197, 94, 0.35);
-      background: linear-gradient(135deg, var(--surface) 0%, rgba(13, 122, 62, 0.08) 100%);
+    .project-actions .muted {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 500;
     }
-    .edu-item {
+    .other-projects {
+      display: grid;
+      gap: 0.75rem;
+      max-width: var(--content-max);
+    }
+    @media (min-width: 600px) { .other-projects { grid-template-columns: repeat(2, 1fr); } }
+    .mini-project {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      transition: border-color 0.2s;
+    }
+    .mini-project:hover { border-color: var(--border-strong); }
+    .mini-project h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.35rem; }
+    .mini-project p { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.5rem; }
+    .mini-project a { font-size: 0.8rem; font-weight: 600; }
+
+    /* Experience */
+    .timeline { max-width: var(--content-max); position: relative; padding-left: 1.5rem; }
+    .timeline::before {
+      content: "";
+      position: absolute; left: 0; top: 8px; bottom: 8px;
+      width: 2px; background: var(--border);
+    }
+    .timeline-item {
+      position: relative;
+      padding-bottom: 2rem;
+    }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-item::before {
+      content: "";
+      position: absolute; left: -1.5rem; top: 8px;
+      width: 10px; height: 10px;
+      background: var(--accent);
+      border: 2px solid var(--bg-elevated);
+      border-radius: 50%;
+      transform: translateX(-4px);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+    .timeline-header {
+      display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: baseline;
+      gap: 0.5rem; margin-bottom: 0.5rem;
+    }
+    .timeline-item h3 { font-size: 1.05rem; font-weight: 700; }
+    .timeline-date {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    .timeline-company {
+      font-size: 0.88rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.65rem;
+    }
+    .timeline-item ul {
+      list-style: none;
+      margin-top: 0.5rem;
+    }
+    .timeline-item li {
+      position: relative;
+      padding-left: 1.1rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.4rem;
+    }
+    .timeline-item li::before {
+      content: "–";
+      position: absolute; left: 0;
+      color: var(--text-muted);
+    }
+
+    /* Education & languages */
+    .edu-card, .contact-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem 1.5rem;
+      max-width: var(--content-max);
+      box-shadow: var(--shadow-sm);
+    }
+    .edu-row {
       padding: 1rem 0;
       border-bottom: 1px solid var(--border);
     }
-    .edu-item:last-child { border-bottom: none; }
-    .edu-item strong { display: block; }
-    .edu-item span { font-size: 0.85rem; color: var(--muted); }
-    .lang-grid { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-    .lang {
-      background: var(--surface);
+    .edu-row:first-child { padding-top: 0; }
+    .edu-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .edu-row strong { display: block; font-size: 0.95rem; }
+    .edu-row span { font-size: 0.85rem; color: var(--text-muted); }
+    .lang-row {
+      display: flex; flex-wrap: wrap; gap: 0.75rem;
+      margin-top: 1.5rem;
+      max-width: var(--content-max);
+    }
+    .lang-chip {
+      display: flex; align-items: center; gap: 0.5rem;
+      background: var(--bg-elevated);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 0.75rem 1rem;
-      min-width: 140px;
+      padding: 0.5rem 0.9rem;
+      font-size: 0.88rem;
     }
-    .lang-flag { font-size: 1.25rem; }
-    .lang-name { font-weight: 600; font-size: 0.9rem; }
-    .lang-level { font-size: 0.8rem; color: var(--muted); }
-    footer {
-      margin-top: 4rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--border);
+    .lang-chip span { color: var(--text-muted); font-size: 0.8rem; }
+
+    /* Contact */
+    .contact-card {
       text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
+      padding: 2.5rem 2rem;
     }
-    .github-banner {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1rem 1.25rem;
-      display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;
+    .contact-card h2 {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .contact-card p {
+      color: var(--text-secondary);
       margin-bottom: 1.5rem;
+      font-size: 0.95rem;
     }
-    .github-banner img { width: 48px; height: 48px; border-radius: 50%; }
-    .github-banner a { color: var(--accent); font-weight: 600; }
+    .contact-links {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;
+    }
+
+    /* Mobile */
+    .mobile-header {
+      display: none;
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(248, 250, 249, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.85rem 1.25rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .mobile-nav-toggle {
+      background: none; border: 1px solid var(--border);
+      border-radius: 8px; padding: 0.4rem 0.6rem;
+      cursor: pointer; font-size: 1.1rem;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed; inset: 0; z-index: 200;
+      background: var(--bg-elevated);
+      padding: 4rem 1.5rem 2rem;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu ul { list-style: none; }
+    .mobile-menu a {
+      display: block;
+      padding: 0.85rem 0;
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+    }
+    .mobile-menu-close {
+      position: absolute; top: 1rem; right: 1.25rem;
+      background: none; border: none; font-size: 1.5rem; cursor: pointer;
+    }
+
+    @media (max-width: 900px) {
+      .sidebar { display: none; }
+      main { margin-left: 0; padding: 0 1.25rem 3rem; }
+      .mobile-header { display: flex; }
+      .hero { padding-top: 2rem; }
+      .stats { grid-template-columns: 1fr; max-width: 100%; }
+    }
+
+    @media print {
+      .sidebar, .mobile-header, .hero-cta, .contact-card .btn { display: none; }
+      main { margin-left: 0; padding: 1rem; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <nav>
-      <ul>
-        <li><a href="#apropos">À propos</a></li>
-        <li><a href="#competences">Compétences</a></li>
-        <li><a href="#projets">Projets</a></li>
-        <li><a href="#experience">Expérience</a></li>
-        <li><a href="#formation">Formation</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#main">Aller au contenu</a>
 
-    <header class="hero" id="contact">
-      <div class="badge">Disponible · Niamey, Niger</div>
-      <h1>Bossou Touré <span>Ibrahim</span></h1>
-      <p class="subtitle">Technical Product Owner · Full Stack Developer</p>
-      <p class="subtitle" style="margin-top: 0.5rem;">
-        Développeur passionné et Product Owner basé à Niamey. Spécialisé dans la création de solutions fintech
-        et la digitalisation des services financiers pour les institutions de microfinance.
-      </p>
-      <div class="contact-row">
-        <a href="mailto:bossoutoureibrahim158@gmail.com">bossoutoureibrahim158@gmail.com</a>
-        <a href="tel:+22780690381">+227 80 69 03 81</a>
-        <a href="https://github.com/Demoslaye" target="_blank" rel="noopener">GitHub @Demoslaye</a>
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="#projets">Voir mes projets</a>
-        <a class="btn btn-outline" href="mailto:bossoutoureibrahim158@gmail.com">Me contacter</a>
-      </div>
-    </header>
+  <header class="mobile-header">
+    <span style="font-weight:700;font-family:var(--serif);">B. Touré Ibrahim</span>
+    <button class="mobile-nav-toggle" id="menuBtn" aria-label="Menu">☰</button>
+  </header>
 
-    <section id="apropos">
-      <h2>À propos</h2>
-      <div class="card">
-        <p>
-          Je combine une vision produit (Agile/Scrum, coordination des parties prenantes) et une expertise technique
-          full stack (Ruby on Rails, Angular, APIs REST). Chez <strong>iFUTUR</strong>, je pilote la digitalisation
-          des services financiers via <strong>Terra Finance</strong> et les projets <strong>IDAN</strong> et <strong>PROMEL</strong>.
-          Mes projets personnels sur GitHub illustrent mon engagement pour des applications web concrètes au service
-          du secteur public et de la finance au Niger.
+  <nav class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <button class="mobile-menu-close" id="menuClose" aria-label="Fermer">×</button>
+    <ul>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#experience">Expérience</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Navigation">
+      <div class="sidebar-brand">
+        <div class="monogram" aria-hidden="true">BTI</div>
+        <div class="sidebar-name">Bossou Touré Ibrahim</div>
+        <div class="sidebar-role">Product Owner &<br />Full Stack Developer</div>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#apropos"><span class="num">01.</span>À propos</a></li>
+          <li><a href="#competences"><span class="num">02.</span>Compétences</a></li>
+          <li><a href="#projets"><span class="num">03.</span>Projets</a></li>
+          <li><a href="#experience"><span class="num">04.</span>Expérience</a></li>
+          <li><a href="#formation"><span class="num">05.</span>Formation</a></li>
+          <li><a href="#contact"><span class="num">06.</span>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="social-links">
+          <a href="https://github.com/Demoslaye" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="mailto:bossoutoureibrahim158@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <main id="main">
+      <!-- Hero -->
+      <header class="hero section">
+        <p class="hero-status">Ouvert aux opportunités · Niamey, Niger</p>
+        <h1>Je conçois et déploie des solutions digitales pour la finance et le secteur public.</h1>
+        <p class="hero-lead">
+          <strong>Technical Product Owner</strong> et <strong>développeur full stack</strong> —
+          je relie la vision produit (Agile, parties prenantes) à l'exécution technique
+          (Rails, Angular, APIs) pour des institutions de microfinance et des services publics au Niger.
         </p>
-      </div>
-    </section>
-
-    <section id="competences">
-      <h2>Compétences techniques</h2>
-      <div class="skills-grid">
-        <div class="skill"><div class="skill-name">Ruby on Rails</div><div class="skill-level">Avancé</div><div class="level-bar"><span style="width:90%"></span></div></div>
-        <div class="skill"><div class="skill-name">Angular</div><div class="skill-level">Avancé</div><div class="level-bar"><span style="width:88%"></span></div></div>
-        <div class="skill"><div class="skill-name">SQL / MySQL</div><div class="skill-level">Avancé</div><div class="level-bar"><span style="width:85%"></span></div></div>
-        <div class="skill"><div class="skill-name">REST API</div><div class="skill-level">Avancé</div><div class="level-bar"><span style="width:88%"></span></div></div>
-        <div class="skill"><div class="skill-name">Agile / Scrum</div><div class="skill-level">Avancé</div><div class="level-bar"><span style="width:90%"></span></div></div>
-        <div class="skill"><div class="skill-name">Python</div><div class="skill-level">Intermédiaire</div><div class="level-bar"><span style="width:60%"></span></div></div>
-        <div class="skill"><div class="skill-name">Java</div><div class="skill-level">Intermédiaire</div><div class="level-bar"><span style="width:55%"></span></div></div>
-        <div class="skill"><div class="skill-name">Git / JIRA</div><div class="skill-level">Intermédiaire</div><div class="level-bar"><span style="width:65%"></span></div></div>
-      </div>
-    </section>
-
-    <section id="projets">
-      <h2>Projets — Applications web</h2>
-
-      <div class="github-banner">
-        <svg width="48" height="48" viewBox="0 0 24 24" fill="var(--text)" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-        <div>
-          <strong>GitHub — @Demoslaye</strong>
-          <p style="color:var(--muted);font-size:0.9rem;margin-top:0.25rem;">
-            Dépôts d'applications web Ruby on Rails, APIs et interfaces. Certains projets sont en dépôt privé.
-          </p>
-          <a href="https://github.com/Demoslaye" target="_blank" rel="noopener">github.com/Demoslaye →</a>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projets">Voir mes réalisations</a>
+          <a class="btn btn-secondary" href="mailto:bossoutoureibrahim158@gmail.com?subject=Contact%20portfolio">Me contacter</a>
         </div>
-      </div>
-
-      <div class="projects-grid">
-        <article class="project featured">
-          <div class="project-header">
-            <h3>FinanceTech</h3>
-            <span class="project-type type-personal">GitHub · Perso</span>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-value">3+</div>
+            <div class="stat-label">Années d'expérience tech & produit</div>
           </div>
-          <p>
-            Plateforme de gestion financière moderne pour les institutions de microfinance au Niger.
-            Multi-rôles (super admin, admin institutionnel, clients), gestion des agences, produits financiers,
-            transactions, comptabilité et rapports.
-          </p>
-          <div class="tags">
-            <span class="tag">Ruby on Rails 7.2</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">Tailwind CSS</span>
-            <span class="tag">Devise</span>
-            <span class="tag">Turbo / Stimulus</span>
-            <span class="tag">Fintech</span>
+          <div class="stat">
+            <div class="stat-value">7+</div>
+            <div class="stat-label">Applications web livrées ou en production</div>
           </div>
-          <div class="project-links">
-            <a href="https://github.com/Demoslaye/fintech" target="_blank" rel="noopener">↗ Code source GitHub</a>
+          <div class="stat">
+            <div class="stat-value">2</div>
+            <div class="stat-label">Secteurs clés — Fintech & public</div>
           </div>
-        </article>
-
-        <article class="project">
-          <div class="project-header">
-            <h3>RIA — Permis de séjour en ligne</h3>
-            <span class="project-type type-personal">GitHub · Perso</span>
-          </div>
-          <p>
-            Plateforme web pour les demandes de permis de séjour au Niger. Parcours utilisateur, tableau de bord admin,
-            gestion documentaire, paiements en ligne via iPay et API REST sécurisée.
-          </p>
-          <div class="tags">
-            <span class="tag">Ruby on Rails 7.2</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">Devise</span>
-            <span class="tag">API REST</span>
-            <span class="tag">iPay / Webhooks</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Demoslaye/ria-permis_sejour" target="_blank" rel="noopener">↗ Code source GitHub</a>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-header">
-            <h3>Taxe Niamey</h3>
-            <span class="project-type type-pro">iFUTUR · Pro</span>
-          </div>
-          <p>
-            Application de gestion des taxes municipales pour la Ville de Niamey. Enrôlement des contribuables,
-            cartes NFC, paiements, reçus QR, API JWT pour mobile, dashboards admin et superviseur.
-          </p>
-          <div class="tags">
-            <span class="tag">Ruby on Rails 7.2</span>
-            <span class="tag">Tailwind</span>
-            <span class="tag">Devise / Pundit</span>
-            <span class="tag">API JWT</span>
-            <span class="tag">Heroku</span>
-          </div>
-          <div class="project-links">
-            <span style="font-size:0.8rem;color:var(--muted);">Dépôt organisation iFuturTeam</span>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-header">
-            <h3>Terra Finance</h3>
-            <span class="project-type type-pro">iFUTUR · Pro</span>
-          </div>
-          <p>
-            Plateforme de digitalisation des services financiers (épargne, crédit, transactions) pour institutions
-            de microfinance. Pilotage produit, coordination technique et parties prenantes (projets IDAN, PROMEL).
-          </p>
-          <div class="tags">
-            <span class="tag">Ruby on Rails</span>
-            <span class="tag">Angular</span>
-            <span class="tag">Fintech</span>
-            <span class="tag">Product Owner</span>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-header">
-            <h3>Financial Analytics</h3>
-            <span class="project-type type-school">École / JHipster</span>
-          </div>
-          <p>
-            Application d'analyse financière générée avec JHipster 8. Stack full stack Java/Spring Boot côté backend
-            et Angular côté frontend, avec support PWA.
-          </p>
-          <div class="tags">
-            <span class="tag">JHipster 8.11</span>
-            <span class="tag">Angular</span>
-            <span class="tag">Java</span>
-            <span class="tag">Maven</span>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-header">
-            <h3>Fiche membre</h3>
-            <span class="project-type type-personal">GitHub · Public</span>
-          </div>
-          <p>
-            Interface HTML pour la gestion et l'affichage de fiches membres — projet léger et déployable facilement.
-          </p>
-          <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Demoslaye/fiche-membre" target="_blank" rel="noopener">↗ Code source GitHub</a>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-header">
-            <h3>Pharma — Gestion pharmacie</h3>
-            <span class="project-type type-school">Projet dev</span>
-          </div>
-          <p>
-            Application web Rails pour la gestion d'une pharmacie (stocks, ventes, suivi). Projet de développement
-            full stack avec PostgreSQL.
-          </p>
-          <div class="tags">
-            <span class="tag">Ruby on Rails 7.2</span>
-            <span class="tag">PostgreSQL</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience">
-      <h2>Expériences professionnelles</h2>
-      <div class="timeline">
-        <article class="exp">
-          <div class="exp-header">
-            <span class="exp-title">Technical Product Owner — iFUTUR</span>
-            <span class="exp-meta">Oct. 2024 — Aujourd'hui · Niamey</span>
-          </div>
-          <p>
-            Pilotage de la digitalisation des services financiers (épargne, crédit, transactions) via Terra Finance.
-            Gestion des projets IDAN et PROMEL, coordination des équipes techniques et des parties prenantes.
-          </p>
-          <div class="tags">
-            <span class="tag">Ruby on Rails</span>
-            <span class="tag">Angular</span>
-            <span class="tag">Fintech</span>
-            <span class="tag">Agile</span>
-            <span class="tag">Product Management</span>
-          </div>
-        </article>
-        <article class="exp">
-          <div class="exp-header">
-            <span class="exp-title">Chargé de Support IT — CPEC TONTONI</span>
-            <span class="exp-meta">Avr. — Sept. 2024 · Niamey</span>
-          </div>
-          <p>
-            Support technique et maintenance des systèmes informatiques. Développement et maintenance d'applications
-            pour la microfinance. Formation des utilisateurs sur les outils numériques.
-          </p>
-          <div class="tags">
-            <span class="tag">Support IT</span>
-            <span class="tag">Python</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Microfinance</span>
-          </div>
-        </article>
-        <article class="exp">
-          <div class="exp-header">
-            <span class="exp-title">Commercial / Chargé de clientèle — Airtel Niger</span>
-            <span class="exp-meta">2022 — 2023 · Niamey</span>
-          </div>
-          <p>
-            Développement commercial et gestion de la relation client. Prospection et fidélisation d'une clientèle
-            entreprises et particuliers dans le secteur des télécommunications.
-          </p>
-          <div class="tags">
-            <span class="tag">Business Development</span>
-            <span class="tag">Relation client</span>
-            <span class="tag">Télécoms</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="formation">
-      <h2>Formation</h2>
-      <div class="card">
-        <div class="edu-item">
-          <strong>Licence en Informatique — Développement d'applications</strong>
-          <span>HETEC · Niamey, Niger · 2022 — 2025</span>
         </div>
-        <div class="edu-item">
-          <strong>Baccalauréat Série E — Sciences et Techniques</strong>
-          <span>Lycée Technique Dan Kassawa · Maradi, Niger · 2019 — 2020</span>
+      </header>
+
+      <!-- About -->
+      <section class="section" id="apropos">
+        <p class="section-label">01. À propos</p>
+        <h2 class="section-title">Du backlog au déploiement</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Basé à <strong>Niamey</strong>, j'accompagne la transformation numérique des organisations
+              qui ont un impact réel sur l'économie locale — microfinance, collectivités, services administratifs.
+            </p>
+            <p>
+              Chez <strong>iFUTUR</strong>, je pilote <strong>Terra Finance</strong> et les projets
+              <strong>IDAN</strong> et <strong>PROMEL</strong> : priorisation, user stories, coordination
+              des équipes dev, et alignement avec les métiers finance.
+            </p>
+            <p>
+              En parallèle, je développe des applications web complètes sur GitHub — preuves concrètes
+              de ma capacité à livrer, pas seulement à planifier.
+            </p>
+          </div>
+          <div class="highlights">
+            <h3>Ce que j'apporte</h3>
+            <ul>
+              <li>Traduction des besoins métier en specs techniques actionnables</li>
+              <li>Applications Rails & Angular prêtes pour la production</li>
+              <li>APIs REST, paiements mobiles, dashboards admin</li>
+              <li>Formation utilisateurs & support post-déploiement</li>
+              <li>Contexte Niger & Afrique de l'Ouest (mobile money, microfinance)</li>
+            </ul>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section>
-      <h2>Langues</h2>
-      <div class="lang-grid">
-        <div class="lang"><div class="lang-flag">🇫🇷</div><div class="lang-name">Français</div><div class="lang-level">Courant</div></div>
-        <div class="lang"><div class="lang-flag">🇬🇧</div><div class="lang-name">Anglais</div><div class="lang-level">Intermédiaire</div></div>
-        <div class="lang"><div class="lang-flag">🇸🇦</div><div class="lang-name">Arabe</div><div class="lang-level">Notions</div></div>
-        <div class="lang"><div class="lang-flag">🌍</div><div class="lang-name">Zarma / Haoussa</div><div class="lang-level">Maternel</div></div>
-      </div>
-    </section>
+      <!-- Skills -->
+      <section class="section" id="competences">
+        <p class="section-label">02. Compétences</p>
+        <h2 class="section-title">Stack & méthodes</h2>
+        <div class="skills-categories">
+          <div class="skill-group">
+            <h3>Produit & delivery</h3>
+            <div class="skill-pills">
+              <span class="pill highlight">Agile / Scrum</span>
+              <span class="pill highlight">Product Ownership</span>
+              <span class="pill">Backlog & user stories</span>
+              <span class="pill">JIRA</span>
+              <span class="pill">Coordination stakeholders</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Backend & données</h3>
+            <div class="skill-pills">
+              <span class="pill highlight">Ruby on Rails</span>
+              <span class="pill highlight">REST API</span>
+              <span class="pill highlight">SQL / PostgreSQL</span>
+              <span class="pill">Python</span>
+              <span class="pill">Java</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <div class="skill-pills">
+              <span class="pill highlight">Angular</span>
+              <span class="pill">Tailwind CSS</span>
+              <span class="pill">Hotwire (Turbo / Stimulus)</span>
+              <span class="pill">HTML / CSS</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Outils & domaines</h3>
+            <div class="skill-pills">
+              <span class="pill highlight">Git</span>
+              <span class="pill highlight">Fintech</span>
+              <span class="pill">Microfinance</span>
+              <span class="pill">Devise / Auth JWT</span>
+              <span class="pill">Heroku / déploiement</span>
+            </div>
+          </div>
+        </div>
+      </section>
 
-    <footer>
-      <p>© 2026 Bossou Touré Ibrahim — Portfolio</p>
-      <p style="margin-top:0.5rem;">
-        <a href="mailto:bossoutoureibrahim158@gmail.com" style="color:var(--accent);">bossoutoureibrahim158@gmail.com</a>
-        ·
-        <a href="https://github.com/Demoslaye" target="_blank" rel="noopener" style="color:var(--accent);">GitHub</a>
-      </p>
-    </footer>
+      <!-- Projects -->
+      <section class="section" id="projets">
+        <p class="section-label">03. Projets sélectionnés</p>
+        <h2 class="section-title">Études de cas</h2>
+        <p class="projects-intro">
+          Chaque projet est présenté selon la méthode <strong>Problème → Approche → Résultat</strong>,
+          recommandée par les recruteurs tech en 2026 pour évaluer votre impact, pas seulement votre stack.
+        </p>
+
+        <article class="project-card featured">
+          <div class="project-top">
+            <div class="project-meta-left">
+              <h3>Terra Finance</h3>
+              <p class="project-tagline">Digitalisation des services financiers · iFUTUR</p>
+            </div>
+            <span class="project-badge badge-pro">Professionnel</span>
+          </div>
+          <div class="project-body">
+            <div class="psr-grid">
+              <div class="psr-item">
+                <label>Problème</label>
+                <p>Les IMF avaient besoin de digitaliser épargne, crédit et transactions sur une plateforme unifiée.</p>
+              </div>
+              <div class="psr-item">
+                <label>Mon rôle</label>
+                <p>Technical Product Owner — backlog, priorisation, coordination dev & métiers (IDAN, PROMEL).</p>
+              </div>
+              <div class="psr-item">
+                <label>Résultat</label>
+                <p class="result">Plateforme en production, adoption progressive par les institutions partenaires.</p>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Ruby on Rails</span>
+              <span class="stack-tag">Angular</span>
+              <span class="stack-tag">Fintech</span>
+              <span class="stack-tag">Agile</span>
+            </div>
+            <div class="project-actions"><span class="muted">Projet entreprise — code privé iFuturTeam</span></div>
+          </div>
+        </article>
+
+        <article class="project-card featured">
+          <div class="project-top">
+            <div class="project-meta-left">
+              <h3>FinanceTech</h3>
+              <p class="project-tagline">Plateforme microfinance multi-institutions</p>
+            </div>
+            <span class="project-badge badge-perso">GitHub</span>
+          </div>
+          <div class="project-body">
+            <div class="psr-grid">
+              <div class="psr-item">
+                <label>Problème</label>
+                <p>Centraliser la gestion clients, agences, produits financiers et transactions pour plusieurs IMF.</p>
+              </div>
+              <div class="psr-item">
+                <label>Mon rôle</label>
+                <p>Développeur full stack — architecture Rails, interfaces admin, authentification multi-rôles.</p>
+              </div>
+              <div class="psr-item">
+                <label>Résultat</label>
+                <p class="result">Application complète avec dashboards super-admin et institutionnels.</p>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Rails 7.2</span>
+              <span class="stack-tag">PostgreSQL</span>
+              <span class="stack-tag">Tailwind</span>
+              <span class="stack-tag">Devise</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/Demoslaye/fintech" target="_blank" rel="noopener">Code source →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-meta-left">
+              <h3>Taxe Niamey</h3>
+              <p class="project-tagline">Gestion des taxes municipales · Ville de Niamey</p>
+            </div>
+            <span class="project-badge badge-public">Secteur public</span>
+          </div>
+          <div class="project-body">
+            <div class="psr-grid">
+              <div class="psr-item">
+                <label>Problème</label>
+                <p>Moderniser l'enrôlement, le recouvrement et le suivi des contribuables municipaux.</p>
+              </div>
+              <div class="psr-item">
+                <label>Mon rôle</label>
+                <p>Développement & évolutions — API mobile JWT, NFC, dashboards superviseur.</p>
+              </div>
+              <div class="psr-item">
+                <label>Résultat</label>
+                <p class="result">App déployée (Heroku), reçus QR, agents terrain équipés.</p>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Rails 7.2</span>
+              <span class="stack-tag">API JWT</span>
+              <span class="stack-tag">Pundit</span>
+              <span class="stack-tag">Heroku</span>
+            </div>
+            <div class="project-actions"><span class="muted">Dépôt iFuturTeam</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-meta-left">
+              <h3>RIA — Permis de séjour</h3>
+              <p class="project-tagline">Démarches administratives en ligne · Niger</p>
+            </div>
+            <span class="project-badge badge-perso">GitHub</span>
+          </div>
+          <div class="project-body">
+            <div class="psr-grid">
+              <div class="psr-item">
+                <label>Problème</label>
+                <p>Simplifier les demandes de titre de séjour et le suivi documentaire pour les usagers.</p>
+              </div>
+              <div class="psr-item">
+                <label>Mon rôle</label>
+                <p>Full stack — parcours utilisateur, admin, intégration paiement iPay & webhooks.</p>
+              </div>
+              <div class="psr-item">
+                <label>Résultat</label>
+                <p class="result">Plateforme fonctionnelle avec paiement en ligne et espace admin.</p>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Rails 7.2</span>
+              <span class="stack-tag">iPay</span>
+              <span class="stack-tag">API REST</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/Demoslaye/ria-permis_sejour" target="_blank" rel="noopener">Code source →</a>
+            </div>
+          </div>
+        </article>
+
+        <h3 style="font-size:1rem;font-weight:600;color:var(--text-muted);margin:2rem 0 1rem;">Autres projets</h3>
+        <div class="other-projects">
+          <div class="mini-project">
+            <h4>Financial Analytics</h4>
+            <p>Analyse financière — JHipster 8, Java/Spring Boot & Angular.</p>
+            <span class="muted" style="font-size:0.8rem;">Projet académique</span>
+          </div>
+          <div class="mini-project">
+            <h4>Pharma</h4>
+            <p>Gestion pharmacie — stocks & ventes, Rails + PostgreSQL.</p>
+          </div>
+          <div class="mini-project">
+            <h4>Fiche membre</h4>
+            <p>Interface HTML fiches membres, déployable rapidement.</p>
+            <a href="https://github.com/Demoslaye/fiche-membre" target="_blank" rel="noopener">GitHub →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section" id="experience">
+        <p class="section-label">04. Expérience</p>
+        <h2 class="section-title">Parcours professionnel</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <h3>Technical Product Owner</h3>
+              <span class="timeline-date">Oct. 2024 — Aujourd'hui</span>
+            </div>
+            <div class="timeline-company">iFUTUR · Niamey</div>
+            <ul>
+              <li>Pilotage Terra Finance : épargne, crédit, transactions digitalisés</li>
+              <li>Gestion projets IDAN & PROMEL, alignement parties prenantes</li>
+              <li>Coordination équipes techniques Rails / Angular en Agile</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <h3>Chargé de Support IT</h3>
+              <span class="timeline-date">Avr. — Sept. 2024</span>
+            </div>
+            <div class="timeline-company">CPEC TONTONI · Niamey</div>
+            <ul>
+              <li>Maintenance systèmes & applications microfinance</li>
+              <li>Développement d'outils internes (Python, SQL)</li>
+              <li>Formation des utilisateurs aux outils numériques</li>
+            </ul>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <h3>Commercial / Chargé de clientèle</h3>
+              <span class="timeline-date">2022 — 2023</span>
+            </div>
+            <div class="timeline-company">Airtel Niger · Niamey</div>
+            <ul>
+              <li>Prospection B2B & B2C, fidélisation clientèle télécoms</li>
+              <li>Base solide en relation client et compréhension des usages terrain</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="section" id="formation">
+        <p class="section-label">05. Formation & langues</p>
+        <h2 class="section-title">Parcours académique</h2>
+        <div class="edu-card">
+          <div class="edu-row">
+            <strong>Licence en Informatique — Développement d'applications</strong>
+            <span>HETEC · Niamey · 2022 — 2025</span>
+          </div>
+          <div class="edu-row">
+            <strong>Baccalauréat Série E — Sciences et Techniques</strong>
+            <span>Lycée Technique Dan Kassawa · Maradi · 2019 — 2020</span>
+          </div>
+        </div>
+        <div class="lang-row">
+          <div class="lang-chip">🇫🇷 Français <span>Courant</span></div>
+          <div class="lang-chip">🇬🇧 Anglais <span>Intermédiaire</span></div>
+          <div class="lang-chip">🇸🇦 Arabe <span>Notions</span></div>
+          <div class="lang-chip">🌍 Zarma / Haoussa <span>Maternel</span></div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section" id="contact">
+        <p class="section-label">06. Contact</p>
+        <div class="contact-card">
+          <h2>Travaillons ensemble</h2>
+          <p>
+            Vous recrutez un Product Owner technique ou un développeur fintech au Niger ?
+            Discutons de votre projet.
+          </p>
+          <div class="contact-links">
+            <a class="btn btn-primary" href="mailto:bossoutoureibrahim158@gmail.com">bossoutoureibrahim158@gmail.com</a>
+            <a class="btn btn-secondary" href="tel:+22780690381">+227 80 69 03 81</a>
+            <a class="btn btn-secondary" href="https://github.com/Demoslaye" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <p style="text-align:center;margin-top:3rem;font-size:0.8rem;color:var(--text-muted);">
+          © 2026 Bossou Touré Ibrahim · <a href="https://demoslaye.github.io/">demoslaye.github.io</a>
+        </p>
+      </section>
+    </main>
   </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const menuClose = document.getElementById('menuClose');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => mobileMenu.classList.add('open'));
+    menuClose?.addEventListener('click', () => mobileMenu.classList.remove('open'));
+    mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+    const sections = document.querySelectorAll('section[id], header.hero');
+    const navLinks = document.querySelectorAll('.sidebar-nav a');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(s => { if (s.id) observer.observe(s); });
+  </script>
 </body>
 </html>
