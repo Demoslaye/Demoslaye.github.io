@@ -25,7 +25,7 @@
     "email": "bossoutoureibrahim158@gmail.com",
     "telephone": "+22780690381",
     "address": { "@type": "PostalAddress", "addressLocality": "Niamey", "addressCountry": "NE" },
-    "knowsAbout": ["Ruby on Rails", "Angular", "Fintech", "Agile", "Product Management", "Microfinance"],
+    "knowsAbout": ["Ruby on Rails", "Angular", "Fintech", "Agile", "Product Management", "Microfinance", "Inclusion financière", "Mobile Money"],
     "sameAs": ["https://github.com/Demoslaye"]
   }
   </script>
@@ -394,6 +394,46 @@
     .badge-pro { background: var(--gold-bg); color: var(--gold); }
     .badge-perso { background: var(--accent-light); color: var(--accent); }
     .badge-public { background: #eff6ff; color: #1d4ed8; }
+    .badge-impact { background: #f0fdf4; color: #166534; }
+    .projects-subtitle {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 2.5rem 0 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      max-width: var(--content-max);
+    }
+    .impact-table-wrap {
+      max-width: var(--content-max);
+      overflow-x: auto;
+      margin-top: 2rem;
+    }
+    .impact-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .impact-table th,
+    .impact-table td {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    .impact-table th {
+      background: var(--bg);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .impact-table tr:last-child td { border-bottom: none; }
+    .impact-table td:first-child { font-weight: 600; color: var(--text); }
     .project-body { padding: 1.25rem 1.5rem 1.5rem; }
     .psr-grid {
       display: grid;
@@ -681,12 +721,12 @@
             <div class="stat-label">Années d'expérience tech & produit</div>
           </div>
           <div class="stat">
-            <div class="stat-value">7+</div>
-            <div class="stat-label">Applications web livrées ou en production</div>
+            <div class="stat-value">10+</div>
+            <div class="stat-label">Projets fintech, inclusion & apps web</div>
           </div>
           <div class="stat">
-            <div class="stat-value">2</div>
-            <div class="stat-label">Secteurs clés — Fintech & public</div>
+            <div class="stat-value">3</div>
+            <div class="stat-label">Axes — Fintech, inclusion rurale & public</div>
           </div>
         </div>
       </header>
@@ -702,9 +742,10 @@
               qui ont un impact réel sur l'économie locale — microfinance, collectivités, services administratifs.
             </p>
             <p>
-              Chez <strong>iFUTUR</strong>, je pilote <strong>Terra Finance</strong> et les projets
-              <strong>IDAN</strong> et <strong>PROMEL</strong> : priorisation, user stories, coordination
-              des équipes dev, et alignement avec les métiers finance.
+              Chez <strong>iFUTUR</strong>, je pilote <strong>Terra Finance</strong>, les projets
+              <strong>IDAN</strong>, <strong>PROMEL</strong>, <strong>SAC-PVI</strong>, la
+              <strong>digitalisation des MMD</strong> et <strong>NARIMEY / HASKE</strong> : priorisation,
+              user stories, coordination des équipes et alignement avec les métiers finance.
             </p>
             <p>
               En parallèle, je développe des applications web complètes sur GitHub — preuves concrètes
@@ -718,7 +759,8 @@
               <li>Applications Rails & Angular prêtes pour la production</li>
               <li>APIs REST, paiements mobiles, dashboards admin</li>
               <li>Formation utilisateurs & support post-déploiement</li>
-              <li>Contexte Niger & Afrique de l'Ouest (mobile money, microfinance)</li>
+              <li>Inclusion financière rurale (ANSI, CARITAS, Mobile Money)</li>
+              <li>Contexte Niger & Afrique de l'Ouest (Niger 2.0, épargne digitale)</li>
             </ul>
           </div>
         </div>
@@ -763,6 +805,8 @@
             <div class="skill-pills">
               <span class="pill highlight">Git</span>
               <span class="pill highlight">Fintech</span>
+              <span class="pill highlight">Mobile Money</span>
+              <span class="pill">Inclusion financière</span>
               <span class="pill">Microfinance</span>
               <span class="pill">Devise / Auth JWT</span>
               <span class="pill">Heroku / déploiement</span>
@@ -812,6 +856,110 @@
             <div class="project-actions"><span class="muted">Projet entreprise — code privé iFuturTeam</span></div>
           </div>
         </article>
+
+        <h3 class="projects-subtitle">Inclusion financière & impact national</h3>
+
+        <article class="project-card featured">
+          <div class="project-top">
+            <div class="project-meta-left">
+              <h3>SAC-PVI — Start-up & Fintech Challenge</h3>
+              <p class="project-tagline">Projet Villages Intelligents · ANSI · Niger</p>
+            </div>
+            <span class="project-badge badge-impact">Inclusion rurale</span>
+          </div>
+          <div class="project-body">
+            <div class="psr-grid">
+              <div class="psr-item">
+                <label>Problème</label>
+                <p>Les zones rurales manquent d'accès aux technologies numériques et aux services financiers digitaux.</p>
+              </div>
+              <div class="psr-item">
+                <label>Mon rôle</label>
+                <p>Accompagnement des start-ups & fintechs — innovation locale, paiements digitaux, épargne/crédit, agri-tech.</p>
+              </div>
+              <div class="psr-item">
+                <label>Impact</label>
+                <p class="result">Financement, encadrement entrepreneurial et accès réseaux partenaires pour les lauréats.</p>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">ANSI / PVI</span>
+              <span class="stack-tag">Fintech Challenge</span>
+              <span class="stack-tag">Inclusion financière</span>
+              <span class="stack-tag">Zones rurales</span>
+              <span class="stack-tag">Niger 2.0</span>
+            </div>
+            <div class="project-actions"><span class="muted">Start-ups, jeunes entrepreneurs, femmes · paiements, Mobile Money, e-commerce rural</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-meta-left">
+              <h3>Digitalisation des MMD</h3>
+              <p class="project-tagline">Marchands Mobile Money Digitaux</p>
+            </div>
+            <span class="project-badge badge-impact">Mobile Money</span>
+          </div>
+          <div class="project-body">
+            <div class="psr-grid">
+              <div class="psr-item">
+                <label>Problème</label>
+                <p>Gestion manuelle des agents MMD : traçabilité limitée, risques de fraude, suivi des performances difficile.</p>
+              </div>
+              <div class="psr-item">
+                <label>Mon rôle</label>
+                <p>Déploiement outils digitaux — enrôlement agents, bases de données, dashboards supervision, formations.</p>
+              </div>
+              <div class="psr-item">
+                <label>Impact</label>
+                <p class="result">Réseau d'agents professionnalisé, transactions traçables, inclusion financière renforcée.</p>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">Mobile Money</span>
+              <span class="stack-tag">Agents terrain</span>
+              <span class="stack-tag">Tableaux de bord</span>
+              <span class="stack-tag">Traçabilité</span>
+            </div>
+            <div class="project-actions"><span class="muted">Dépôts, retraits, paiements marchands, transferts, factures</span></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <div class="project-meta-left">
+              <h3>NARIMEY — Produit HASKE</h3>
+              <p class="project-tagline">Épargne & autonomisation · CARITAS · zones rurales</p>
+            </div>
+            <span class="project-badge badge-impact">Épargne digitale</span>
+          </div>
+          <div class="project-body">
+            <div class="psr-grid">
+              <div class="psr-item">
+                <label>Problème</label>
+                <p>Femmes, jeunes et ménages vulnérables ont peu d'accès à l'épargne structurée et aux AGR.</p>
+              </div>
+              <div class="psr-item">
+                <label>Mon rôle</label>
+                <p>Déploiement HASKE — études terrain, sensibilisation communautaire, ouverture comptes épargne, formation financière.</p>
+              </div>
+              <div class="psr-item">
+                <label>Impact</label>
+                <p class="result">Culture d'épargne régulière, résilience économique et autonomisation des femmes en milieu rural.</p>
+              </div>
+            </div>
+            <div class="project-stack">
+              <span class="stack-tag">HASKE</span>
+              <span class="stack-tag">Épargne communautaire</span>
+              <span class="stack-tag">AGR</span>
+              <span class="stack-tag">Éducation financière</span>
+            </div>
+            <div class="project-actions"><span class="muted">Bénéficiaires : femmes, jeunes, ménages ruraux vulnérables</span></div>
+          </div>
+        </article>
+
+        <h3 class="projects-subtitle">Applications web & plateformes</h3>
 
         <article class="project-card featured">
           <div class="project-top">
@@ -932,6 +1080,35 @@
             <a href="https://github.com/Demoslaye/fiche-membre" target="_blank" rel="noopener">GitHub →</a>
           </div>
         </div>
+
+        <div class="impact-table-wrap">
+          <table class="impact-table">
+            <thead>
+              <tr>
+                <th>Projet</th>
+                <th>Objectif principal</th>
+                <th>Bénéficiaires</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>SAC-PVI</td>
+                <td>Soutenir innovations numériques & fintechs</td>
+                <td>Start-ups, jeunes, zones rurales</td>
+              </tr>
+              <tr>
+                <td>Digitalisation MMD</td>
+                <td>Moderniser le réseau Mobile Money</td>
+                <td>Agents, commerçants, clients</td>
+              </tr>
+              <tr>
+                <td>NARIMEY / HASKE</td>
+                <td>Promouvoir épargne & inclusion financière</td>
+                <td>Femmes, jeunes, ménages vulnérables</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <!-- Experience -->
@@ -946,8 +1123,7 @@
             </div>
             <div class="timeline-company">iFUTUR · Niamey</div>
             <ul>
-              <li>Pilotage Terra Finance : épargne, crédit, transactions digitalisés</li>
-              <li>Gestion projets IDAN & PROMEL, alignement parties prenantes</li>
+              <li>Pilotage Terra Finance, IDAN, PROMEL, SAC-PVI, MMD & NARIMEY/HASKE</li>
               <li>Coordination équipes techniques Rails / Angular en Agile</li>
             </ul>
           </article>
